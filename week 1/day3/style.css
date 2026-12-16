@@ -1,0 +1,320 @@
+
+/* =====================================
+   1. CSS SELECTORS
+===================================== */
+
+/* Universal selector: applies to every element */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Element selector */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4fbf7;
+  color: #263238;
+  line-height: 1.6;
+}
+
+/* Element selector */
+header {
+  background: linear-gradient(135deg, #123456, #2874a6);
+  color: rgb(139, 21, 21);
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+}
+
+/* ID selector */
+#home {
+  text-align: center;
+}
+
+/* Group selector */
+h1,
+h2,
+h3 {
+  font-weight: bold;
+}
+
+/* Attribute selector */
+a[target="_blank"] {
+  color: #0879c9;
+}
+
+/* Pseudo-class selector */
+a:hover {
+  color: #e67e22;
+}
+
+/* =====================================
+   2. TYPOGRAPHY
+===================================== */
+
+header h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+header h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #d6eaf8;
+}
+
+header p {
+  font-size: 17px;
+}
+
+h2 {
+  color: #123456;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #2874a6;
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: #2874a6;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+/* =====================================
+   3. BOX MODEL
+   margin, border, padding, content
+===================================== */
+
+main {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  margin-bottom: 25px;
+  padding: 30px;
+  border: 1px solid #e0e6ed;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+/* Profile picture */
+img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #2874a6;
+  margin-top: 20px;
+}
+
+/* =====================================
+   4. DISPLAY PROPERTY
+===================================== */
+
+/* Navigation uses flexbox */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  background-color: #ffffff;
+  padding: 18px;
+}
+
+/* Links behave like inline-block elements */
+nav a {
+  display: inline-block;
+  text-decoration: none;
+  color: #123456;
+  font-weight: bold;
+  padding: 5px 10px;
+}
+
+/* Skills lists */
+ul,
+ol {
+  margin-left: 25px;
+  margin-bottom: 15px;
+}
+
+li {
+  padding: 5px 0;
+}
+
+/* Project articles */
+article {
+  display: block;
+  background-color: #f4f7fb;
+  padding: 20px;
+  margin: 15px 0;
+  border-left: 4px solid #2874a6;
+  border-radius: 6px;
+}
+
+/* =====================================
+   5. POSITIONING
+===================================== */
+
+/* Sticky navigation stays at the top while scrolling */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Header is the reference point for positioned elements */
+header {
+  position: relative;
+}
+
+/* Decorative circle positioned inside the header */
+header::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background-color: #f1c40f;
+  border-radius: 50%;
+  top: 20px;
+  right: 25px;
+}
+
+/* =====================================
+   TABLE STYLING
+===================================== */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th,
+td {
+  border: 1px solid #d5dce3;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #123456;
+  color: white;
+}
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+form {
+  margin-top: 20px;
+}
+
+label {
+  display: inline-block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #2874a6;
+  box-shadow: 0 0 5px rgba(40, 116, 166, 0.3);
+}
+
+button {
+  background-color: #123456;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  margin: 5px 5px 5px 0;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background-color: #2874a6;
+}
+
+/* =====================================
+   LINKS
+===================================== */
+
+a {
+  transition: color 0.3s ease;
+}
+
+section a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+  background-color: #123456;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+footer a {
+  color: #f1c40f;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 30px;
+  }
+
+  nav {
+    gap: 10px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  table {
+    font-size: 14px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
